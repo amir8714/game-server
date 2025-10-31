@@ -1,0 +1,10 @@
+{
+  "players": [
+    { "id": 1, "name": "Blaze", "country": "IN", "score": 120 },
+    { "id": 2, "name": "Shadow", "country": "US", "score": 110 },
+    { "id": 3, "name": "Nova", "country": "CA", "score": 100 }
+  ],
+  "matches": [
+    { "id": "m001", "title": "Match 1", "players": ["Blaze", "Shadow"], "status": "Pending" }
+  ]
+}
